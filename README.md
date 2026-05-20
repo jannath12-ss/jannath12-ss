@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi there 👋 I'm Jannath S S
 
-<!--
-**jannath12-ss/jannath12-ss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌸 Aspiring Full Stack Developer
+💻 Passionate about Web Development & Programming
+🎓 Diploma in Computer Engineering Student
+📍 From Nedumangadu, Kerala
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 🌱 Currently learning **React, Python & SQL**
+* 💡 Interested in **Frontend Development**
+* 🎯 Goal: To become a skilled Full Stack Developer
+* ✨ Love creating modern and responsive websites
+
+---
+
+## 🛠️ Skills
+
+* 💻 HTML
+* 🎨 CSS
+* ⚡ JavaScript
+* ⚛️ React
+* 🐍 Python
+* 🗄️ SQL
+* 🔹 C Programming
+
+---
+
+## 📂 Projects
+
+### 🎓 Campus Placement System
+
+A web-based application developed to simplify and manage placement activities in colleges.
+
+#### 🔧 Technologies Used:
+
+* HTML
+* CSS
+* JavaScript
+* React
+* Python
+* SQL
+
+---
+
+## 📫 Contact Me
+
+* 📧 Email: [jannath@gmail.com](mailto:jannath@gmail.com)
+* 🌐 LinkedIn: linkedin.com/in/jannath
+* 📍 Kerala, India
+
+---
+
+## ✨ Fun Fact
+
+🌸 I enjoy designing beautiful UI pages with animations and glassmorphism effects.
+
+---
+
+⭐ Thanks for visiting my profile!
